@@ -9,9 +9,7 @@
 |---|---|---|
 | [**LuminaAI**](https://github.com/nnbakirtzis/LuminaAI) | AI job finder that ranks roles by fit, salary outlook and long-term career value, and tailors your resume to each one | TypeScript · Gemini |
 | [**Gnostix**](https://github.com/nnbakirtzis/Gnostix) | A minimalist "second brain": upload documents, get AI summaries, key points and action items | Next.js · Prisma · Turso · Gemini/Ollama |
-| [**claude_orchestrator**](https://github.com/nnbakirtzis/claude_orchestrator) | Control Claude Code agents with hand gestures through your webcam (MediaPipe) | Python · OpenCV · MediaPipe |
 | [**VecShield**](https://github.com/nnbakirtzis/vecshield) *(contributor)* | Security and compliance scanning for vector databases and RAG pipelines | Python |
-| [**HTB-CozyHosting**](https://github.com/nnbakirtzis/HTB-CozyHosting) | Hack The Box write-up: web app exploitation, lateral movement and privilege escalation | Security |
 
 ### 🛠️ Tech stack
 
