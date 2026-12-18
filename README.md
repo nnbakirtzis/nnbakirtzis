@@ -19,13 +19,6 @@
   <img src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,tailwind,prisma,html,css,linux,git,docker&theme=dark" />
 </p>
 
-### 📊 GitHub stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nnbakirtzis&show_icons=true&theme=transparent&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nnbakirtzis&layout=compact&theme=transparent&hide_border=true" />
-</p>
-
 ### 📫 Get in touch
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikolaos-bakirtzis/)
